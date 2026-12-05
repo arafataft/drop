@@ -19,15 +19,80 @@
 
 ---
 
-## Get DROP
+## Install
 
-| | Where | Notes |
-|---|---|---|
-| **Web** | [drop.arafat.com.bd](https://drop.arafat.com.bd) | Nothing to install. Opens in the browser on any phone or computer. |
-| **Windows 10/11** (64-bit) | [DROP-Windows-Setup.exe](https://github.com/arafataft/drop/releases/latest/download/DROP-Windows-Setup.exe) | Updates itself. If Windows says it does not know the publisher, choose *More info*, then *Run anyway*. |
-| **Android 7 or newer** | [DROP-Android.apk](https://github.com/arafataft/drop/releases/latest/download/DROP-Android.apk) | Allow your browser to install apps when it asks. DROP shows a banner when a new version is out. |
-| **Mac** (Intel or Apple chip) | [DROP-macOS.dmg](https://github.com/arafataft/drop/releases/latest/download/DROP-macOS.dmg) | Drag DROP to Applications. Not signed by Apple: the first time, choose *Open Anyway* in *System Settings → Privacy & Security*. |
-| **Linux** (64-bit) | [DROP-Linux.deb](https://github.com/arafataft/drop/releases/latest/download/DROP-Linux.deb) · [DROP-Linux.AppImage](https://github.com/arafataft/drop/releases/latest/download/DROP-Linux.AppImage) | The .deb for Ubuntu 22.04+ and Debian 12+ (`sudo apt install ./DROP-Linux.deb`); the AppImage for other distributions from 2024 or newer. |
+Pick your device. Each takes about a minute.
+
+| Device | Download |
+|---|---|
+| Android phone or tablet (Android 7 or newer) | [DROP-Android.apk](https://github.com/arafataft/drop/releases/latest/download/DROP-Android.apk) |
+| Windows PC (Windows 10 or 11, 64-bit) | [DROP-Windows-Setup.exe](https://github.com/arafataft/drop/releases/latest/download/DROP-Windows-Setup.exe) |
+| Mac (Intel or Apple chip) | [DROP-macOS.dmg](https://github.com/arafataft/drop/releases/latest/download/DROP-macOS.dmg) |
+| Linux: Ubuntu 22.04+, Debian 12+, Linux Mint 21+ | [DROP-Linux.deb](https://github.com/arafataft/drop/releases/latest/download/DROP-Linux.deb) |
+| Linux: other distributions from 2024 or newer | [DROP-Linux.AppImage](https://github.com/arafataft/drop/releases/latest/download/DROP-Linux.AppImage) |
+| iPhone, iPad, or any device without the app | Open [drop.arafat.com.bd](https://drop.arafat.com.bd) in the browser. Nothing to install. |
+
+### Android
+
+1. On the phone, tap the [Android download](https://github.com/arafataft/drop/releases/latest/download/DROP-Android.apk). If the browser asks, tap
+   **Download anyway**.
+2. Tap **Open** when the download finishes (or open *DROP-Android.apk* from *Downloads*).
+3. If the phone says it can't install apps from this source: tap **Settings**, turn on
+   **Allow from this source**, go back and tap **Install**.
+4. If Google Play Protect warns about an unknown app: tap **More details**, then **Install anyway**.
+5. Open DROP and allow notifications, so you see when someone sends you something.
+
+**New version:** DROP shows a banner. Tap **Download** and install it over the old one; your chats
+and settings stay.
+
+### Windows
+
+1. Download [DROP-Windows-Setup.exe](https://github.com/arafataft/drop/releases/latest/download/DROP-Windows-Setup.exe) and open it.
+2. If *Windows protected your PC* appears: click **More info**, then **Run anyway**.
+3. Follow the installer, then open DROP from the Start menu.
+4. When Windows Firewall asks about DROP, tick **both** *Private* and *Public networks* and click
+   **Allow access**. Without this, other devices can't send to your PC. Missed it? In DROP, open
+   *Settings*, click **Get help** under *Connection help*, then **Let DROP in**.
+
+**New version:** DROP updates itself. Click **Update** on its banner.
+
+### Mac
+
+1. Download [DROP-macOS.dmg](https://github.com/arafataft/drop/releases/latest/download/DROP-macOS.dmg) and open it.
+2. Drag **DROP** onto the **Applications** folder.
+3. Open DROP from *Applications*. The first time, macOS says it can't check the app (DROP is not
+   signed by Apple): click **Done** (or **OK**).
+4. Open **System Settings → Privacy & Security**, scroll down and click **Open Anyway** next to
+   DROP. Enter your password, then click **Open**. You only do this once.
+5. When DROP asks to find devices on your local network, click **Allow**.
+
+**New version:** DROP shows a banner. Download the new file and drag DROP onto *Applications* again
+(choose **Replace**).
+
+### Linux
+
+**Ubuntu, Debian, Linux Mint:** download [DROP-Linux.deb](https://github.com/arafataft/drop/releases/latest/download/DROP-Linux.deb), then open a terminal
+in your *Downloads* folder and run:
+
+```sh
+sudo apt install ./DROP-Linux.deb
+```
+
+Open DROP from your apps menu.
+
+**Other distributions:** download [DROP-Linux.AppImage](https://github.com/arafataft/drop/releases/latest/download/DROP-Linux.AppImage), then make it
+runnable and start it (or right-click it → *Properties* → *Allow executing file as program*, then
+double-click):
+
+```sh
+chmod +x DROP-Linux.AppImage
+./DROP-Linux.AppImage
+```
+
+If a firewall is on (ufw, firewalld), DROP's *Settings → Connection help → Get help* shows the
+command that lets other devices send to you.
+
+**New version:** DROP shows a banner. Download the new file and install it the same way.
 
 All versions: [Releases](https://github.com/arafataft/drop/releases).
 
