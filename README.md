@@ -42,8 +42,9 @@ Pick your device. Each takes about a minute.
 4. If Google Play Protect warns about an unknown app: tap **More details**, then **Install anyway**.
 5. Open DROP and allow notifications, so you see when someone sends you something.
 
-**New version:** DROP shows a banner. Tap **Download** and install it over the old one; your chats
-and settings stay.
+**New version:** DROP shows a banner. Tap **Update**: DROP downloads it and Android asks you to
+install it (the first time, allow DROP to install apps, then go back). Your chats and settings
+stay. (Before 0.4.2: tap **Download** and install it over the old one.)
 
 ### Windows
 
@@ -66,8 +67,8 @@ and settings stay.
    DROP. Enter your password, then click **Open**. You only do this once.
 5. When DROP asks to find devices on your local network, click **Allow**.
 
-**New version:** DROP shows a banner. Download the new file and drag DROP onto *Applications* again
-(choose **Replace**).
+**New version:** DROP updates itself: click **Update** on its banner. (Before 0.4.2: download the
+new file and drag DROP onto *Applications* again, choosing **Replace**.)
 
 ### Linux
 
@@ -92,7 +93,8 @@ chmod +x DROP-Linux.AppImage
 If a firewall is on (ufw, firewalld), DROP's *Settings → Connection help → Get help* shows the
 command that lets other devices send to you.
 
-**New version:** DROP shows a banner. Download the new file and install it the same way.
+**New version:** DROP updates itself: click **Update** on its banner (the .deb asks for your
+password). (Before 0.4.2: download the new file and install it the same way.)
 
 All versions: [Releases](https://github.com/arafataft/drop/releases).
 
